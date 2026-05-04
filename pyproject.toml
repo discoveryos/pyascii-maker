@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyascii-maker"
+version = "0.1.0"
+description = "Advanced ASCII art generator with support for images, GIFs, videos, text banners, and multiple export formats"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.7"
+authors = [
+    {name = "Kevin"}
+]
+dependencies = [
+    "Pillow>=9.0.0",
+    "pyfiglet>=0.8.post1",
+]
+
+[project.optional-dependencies]
+video = [
+    "opencv-python-headless>=4.5.0",
+]
+
+[project.scripts]
+pyascii-maker = "pyascii_maker.cli:main"
+
+[project.urls]
+"Homepage" = "https://github.com/discoveryos/pyascii-maker"
+
+[tool.setuptools.packages.find]
+where = ["src"]

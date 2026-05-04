@@ -1,0 +1,2 @@
+[console_scripts]
+pyascii-maker = pyascii_maker.cli:main
